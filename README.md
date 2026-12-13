@@ -41,3 +41,12 @@ ES: si Python no encuentra los certificados raíz, defina `SSL_CERT_FILE` con un
 Platform / Plateforme / Plataforma: [Kestra documentation](https://kestra.io/plugins/plugin-script-python/io.kestra.plugin.scripts.python.commands).
 
 MIT license. Community project; not an official Kestra integration.
+
+
+## Mise à jour / Update / Actualización
+
+Les questions vides ou dépassant 4 096 octets sont refusées avant la requête du flux.
+
+Reject blank or oversized questions before making the Kestra workflow request.
+
+Rechazar preguntas vacías o demasiado grandes antes de la solicitud del flujo Kestra.
